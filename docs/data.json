@@ -1,271 +1,285 @@
 {
-  "trade_date": "2026-12-17",
-  "updated_at": "2026-12-17 22:38:02 (CST)",
-  "_trade_date_src": "calendar",
+  "trade_date": "2026-12-18",
+  "updated_at": "2026-12-18 22:25:54 (CST)",
+  "_trade_date_src": "datasource",
   "indices": {
     "上证指数": {
-      "price": 3616.04,
-      "chg_pct": -0.17,
-      "chg": -6.1,
-      "_src": "eastmoney"
+      "price": 3619.74,
+      "chg": 3.7,
+      "chg_pct": 0.1,
+      "_prev": 3616.04,
+      "_src": "tencent"
     },
     "深证成指": {
-      "price": 10813.23,
-      "chg_pct": 0.07,
-      "chg": 7.04,
-      "_src": "eastmoney"
+      "price": 10722.55,
+      "chg": -90.68,
+      "chg_pct": -0.84,
+      "_prev": 10813.23,
+      "_src": "tencent"
     },
     "创业板指": {
-      "price": 2366.47,
-      "chg_pct": 0.31,
-      "chg": 7.26,
-      "_src": "eastmoney"
+      "price": 2338.39,
+      "chg": -28.08,
+      "chg_pct": -1.19,
+      "_prev": 2366.47,
+      "_src": "tencent"
     },
     "科创50": {
-      "price": 1340.12,
-      "chg_pct": -0.27,
-      "chg": -3.67,
-      "_src": "eastmoney"
+      "price": 1343.9,
+      "chg": 3.78,
+      "chg_pct": 0.28,
+      "_prev": 1340.12,
+      "_src": "tencent"
     },
     "沪深300": {
-      "price": 3992.54,
-      "chg_pct": -0.07,
-      "chg": -2.66,
-      "_src": "eastmoney"
+      "price": 3990.7,
+      "chg": -1.84,
+      "chg_pct": -0.05,
+      "_prev": 3992.54,
+      "_src": "tencent"
     },
     "北证50": {
-      "price": 829.26,
-      "chg_pct": 0.19,
-      "chg": 1.54,
-      "_src": "eastmoney"
+      "price": 813.68,
+      "chg": -15.58,
+      "chg_pct": -1.88,
+      "_prev": 829.26,
+      "_src": "tencent"
     }
   },
   "style": {
     "大盘价值": {
-      "price": 8399.31,
-      "chg_pct": -0.24,
-      "chg": -19.95,
-      "_src": "eastmoney"
+      "price": 8442.52,
+      "chg": 43.21,
+      "chg_pct": 0.51,
+      "_prev": 8399.31,
+      "_src": "tencent"
     },
     "小盘成长": {
-      "price": 5752.09,
-      "chg_pct": -0.3,
-      "chg": -17.05,
-      "_src": "eastmoney"
+      "price": 5693.74,
+      "chg": -58.35,
+      "chg_pct": -1.01,
+      "_prev": 5752.09,
+      "_src": "tencent"
     },
     "国证成长": {
-      "price": 4200.29,
-      "chg_pct": 0.19,
-      "chg": 8.16,
-      "_src": "eastmoney"
+      "price": 4180.41,
+      "chg": -19.88,
+      "chg_pct": -0.47,
+      "_prev": 4200.29,
+      "_src": "tencent"
     },
     "中证红利": {
-      "price": 5533.97,
-      "chg_pct": -0.75,
-      "chg": -41.6,
-      "_src": "eastmoney"
+      "price": 5565.11,
+      "chg": 31.14,
+      "chg_pct": 0.56,
+      "_prev": 5533.97,
+      "_src": "tencent"
     },
     "中证1000": {
-      "price": 6203.24,
-      "chg_pct": 0.17,
-      "chg": 10.7,
-      "_src": "eastmoney"
+      "price": 6130.16,
+      "chg": -73.08,
+      "chg_pct": -1.18,
+      "_prev": 6203.24,
+      "_src": "tencent"
     },
     "国证2000": {
-      "price": 8226.7,
-      "chg_pct": 0.32,
-      "chg": 26.07,
-      "_src": "eastmoney"
+      "price": 8142.87,
+      "chg": -83.83,
+      "chg_pct": -1.02,
+      "_prev": 8226.7,
+      "_src": "tencent"
     },
     "科创50": {
-      "price": 1340.12,
-      "chg_pct": -0.27,
-      "chg": -3.67,
-      "_src": "eastmoney"
+      "price": 1343.9,
+      "chg": 3.78,
+      "chg_pct": 0.28,
+      "_prev": 1340.12,
+      "_src": "tencent"
     },
     "沪深300": {
-      "price": 3992.54,
-      "chg_pct": -0.07,
-      "chg": -2.66,
-      "_src": "eastmoney"
+      "price": 3990.7,
+      "chg": -1.84,
+      "chg_pct": -0.05,
+      "_prev": 3992.54,
+      "_src": "tencent"
     }
   },
   "sectors": [
     {
-      "name": "通信",
-      "chg_pct": 1.53,
-      "chg_5d": 3.89,
-      "chg_20d": 10.43,
-      "net_inflow": 3651371800.0,
-      "net_inflow_5d": 11491476000.0,
-      "amount": 11392702.0,
-      "leader": "广和通",
-      "leader_chg": 19.99
-    },
-    {
-      "name": "有色金属",
-      "chg_pct": 0.91,
-      "chg_5d": -0.04,
-      "chg_20d": 4.75,
-      "net_inflow": 751115900.0,
-      "net_inflow_5d": -3003840500.0,
-      "amount": 4651956.0,
-      "leader": "正海磁材",
-      "leader_chg": 10.67
-    },
-    {
-      "name": "电子",
-      "chg_pct": 0.48,
-      "chg_5d": -1.2,
-      "chg_20d": 5.68,
-      "net_inflow": 1725136099.9999998,
-      "net_inflow_5d": -1824274300.0,
-      "amount": 34450788.0,
-      "leader": "统联精密",
-      "leader_chg": 15.54
-    },
-    {
-      "name": "计算机",
-      "chg_pct": 0.32,
-      "chg_5d": -3.4,
-      "chg_20d": 6.81,
-      "net_inflow": -1182605000.0,
-      "net_inflow_5d": -18160353800.0,
-      "amount": 12026455.0,
-      "leader": "思特奇",
-      "leader_chg": 20.0
-    },
-    {
-      "name": "汽车",
-      "chg_pct": 0.07,
-      "chg_5d": 4.37,
-      "chg_20d": 4.95,
-      "net_inflow": -172330700.0,
-      "net_inflow_5d": 4888594600.0,
-      "amount": 6663303.0,
-      "leader": "千里科技",
-      "leader_chg": 10.03
-    },
-    {
-      "name": "国防军工",
-      "chg_pct": 0.0,
-      "chg_5d": -2.03,
-      "chg_20d": 1.01,
-      "net_inflow": -386180899.99999994,
-      "net_inflow_5d": -3963368200.0,
-      "amount": 2539355.0,
-      "leader": "天奥电子",
-      "leader_chg": 9.99
-    },
-    {
-      "name": "机械设备",
-      "chg_pct": -0.04,
-      "chg_5d": 1.42,
-      "chg_20d": 8.79,
-      "net_inflow": -526635500.0,
-      "net_inflow_5d": 733053700.0,
-      "amount": 12985164.0,
-      "leader": "ST新元",
-      "leader_chg": 19.92
-    },
-    {
-      "name": "家用电器",
-      "chg_pct": -0.1,
-      "chg_5d": 0.28,
-      "chg_20d": 1.14,
-      "net_inflow": -299515700.0,
-      "net_inflow_5d": -4039310800.0,
-      "amount": 2909887.0,
-      "leader": "同星科技",
-      "leader_chg": 14.69
-    },
-    {
-      "name": "非银金融",
-      "chg_pct": -0.19,
-      "chg_5d": -2.0,
-      "chg_20d": -2.39,
-      "net_inflow": -1007799200.0,
-      "net_inflow_5d": -5148969900.0,
-      "amount": 1615888.0,
-      "leader": "华林证券",
-      "leader_chg": 1.59
-    },
-    {
-      "name": "基础化工",
-      "chg_pct": -0.23,
-      "chg_5d": 0.3,
-      "chg_20d": 1.82,
-      "net_inflow": -568814800.0,
-      "net_inflow_5d": -1863030100.0,
-      "amount": 4921777.0,
-      "leader": "中广核技",
-      "leader_chg": 10.04
+      "name": "交通运输",
+      "chg_pct": 0.99,
+      "chg_5d": 0.19,
+      "chg_20d": 0.78,
+      "net_inflow": 94865300.0,
+      "net_inflow_5d": -1492480100.0,
+      "amount": 1780453.0,
+      "leader": "龙洲股份",
+      "leader_chg": 10.08
     },
     {
       "name": "银行",
-      "chg_pct": -0.28,
-      "chg_5d": -1.77,
-      "chg_20d": -3.19,
-      "net_inflow": -237949700.0,
-      "net_inflow_5d": -8019165900.0,
-      "amount": 3039643.0,
-      "leader": "齐鲁银行",
-      "leader_chg": 1.46
-    },
-    {
-      "name": "电力设备",
-      "chg_pct": -0.3,
-      "chg_5d": 1.29,
-      "chg_20d": -2.25,
-      "net_inflow": -1621973599.9999998,
-      "net_inflow_5d": 2205113100.0,
-      "amount": 8435853.0,
-      "leader": "金杨精密",
-      "leader_chg": 19.99
-    },
-    {
-      "name": "房地产",
-      "chg_pct": -0.32,
-      "chg_5d": -3.03,
-      "chg_20d": -0.75,
-      "net_inflow": -24975800.0,
-      "net_inflow_5d": -1997884600.0,
-      "amount": 1071971.0,
-      "leader": "首开股份",
-      "leader_chg": 10.09
-    },
-    {
-      "name": "交通运输",
-      "chg_pct": -0.32,
-      "chg_5d": -0.59,
-      "chg_20d": -1.0,
-      "net_inflow": -63146300.0,
-      "net_inflow_5d": -2203451300.0,
-      "amount": 1523076.0,
-      "leader": "三羊马",
-      "leader_chg": 10.01
-    },
-    {
-      "name": "医药生物",
-      "chg_pct": -0.5,
-      "chg_5d": -0.82,
-      "chg_20d": 1.04,
-      "net_inflow": -1161445600.0,
-      "net_inflow_5d": -6146027400.0,
-      "amount": 6109198.0,
-      "leader": "超研股份",
-      "leader_chg": 20.02
+      "chg_pct": 0.46,
+      "chg_5d": -1.11,
+      "chg_20d": -3.98,
+      "net_inflow": 297151900.0,
+      "net_inflow_5d": -5319629700.0,
+      "amount": 2877096.0,
+      "leader": "交通银行",
+      "leader_chg": 1.77
     },
     {
       "name": "食品饮料",
+      "chg_pct": 0.4,
+      "chg_5d": -2.56,
+      "chg_20d": 4.03,
+      "net_inflow": -510529500.0,
+      "net_inflow_5d": -5200426700.0,
+      "amount": 2654477.0,
+      "leader": "一鸣食品",
+      "leader_chg": 8.4
+    },
+    {
+      "name": "医药生物",
+      "chg_pct": 0.25,
+      "chg_5d": -0.61,
+      "chg_20d": 4.7,
+      "net_inflow": -295150900.0,
+      "net_inflow_5d": -5429593400.0,
+      "amount": 6737145.0,
+      "leader": "康芝药业",
+      "leader_chg": 20.09
+    },
+    {
+      "name": "家用电器",
+      "chg_pct": -0.01,
+      "chg_5d": -0.96,
+      "chg_20d": 2.85,
+      "net_inflow": -655355400.0,
+      "net_inflow_5d": -2460148700.0,
+      "amount": 2829916.0,
+      "leader": "海洋王",
+      "leader_chg": 9.96
+    },
+    {
+      "name": "非银金融",
+      "chg_pct": -0.14,
+      "chg_5d": -1.65,
+      "chg_20d": -2.52,
+      "net_inflow": -878132899.9999999,
+      "net_inflow_5d": -5280960100.0,
+      "amount": 1986078.0,
+      "leader": "海德股份",
+      "leader_chg": 4.96
+    },
+    {
+      "name": "基础化工",
+      "chg_pct": -0.19,
+      "chg_5d": 0.03,
+      "chg_20d": 5.78,
+      "net_inflow": -976413500.0,
+      "net_inflow_5d": -3601473700.0,
+      "amount": 5308743.0,
+      "leader": "中广核技",
+      "leader_chg": 10.08
+    },
+    {
+      "name": "国防军工",
+      "chg_pct": -0.51,
+      "chg_5d": -0.7,
+      "chg_20d": 5.27,
+      "net_inflow": -531709500.0,
+      "net_inflow_5d": -3234180900.0000005,
+      "amount": 2698108.0,
+      "leader": "邦彦技术",
+      "leader_chg": 6.39
+    },
+    {
+      "name": "有色金属",
+      "chg_pct": -0.68,
+      "chg_5d": 1.22,
+      "chg_20d": 7.56,
+      "net_inflow": -1692412200.0,
+      "net_inflow_5d": -2449382500.0,
+      "amount": 4684724.0,
+      "leader": "*ST利源",
+      "leader_chg": 9.72
+    },
+    {
+      "name": "电子",
       "chg_pct": -0.73,
-      "chg_5d": -2.57,
-      "chg_20d": 3.42,
-      "net_inflow": -853811300.0,
-      "net_inflow_5d": -5775449200.0,
-      "amount": 2516147.0,
-      "leader": "青海春天",
+      "chg_5d": 0.73,
+      "chg_20d": 9.96,
+      "net_inflow": -6871540699.999999,
+      "net_inflow_5d": -3949457600.0,
+      "amount": 32616650.0,
+      "leader": "茂硕电源",
+      "leader_chg": 10.01
+    },
+    {
+      "name": "电力设备",
+      "chg_pct": -1.06,
+      "chg_5d": 0.02,
+      "chg_20d": 0.63,
+      "net_inflow": -3086879500.0,
+      "net_inflow_5d": -1765423400.0,
+      "amount": 8627239.0,
+      "leader": "*ST仕净",
+      "leader_chg": 19.84
+    },
+    {
+      "name": "计算机",
+      "chg_pct": -1.14,
+      "chg_5d": -2.26,
+      "chg_20d": 10.48,
+      "net_inflow": -4424943800.0,
+      "net_inflow_5d": -15326194400.0,
+      "amount": 11135561.0,
+      "leader": "思创智联",
+      "leader_chg": 20.18
+    },
+    {
+      "name": "房地产",
+      "chg_pct": -1.27,
+      "chg_5d": -3.48,
+      "chg_20d": 1.9,
+      "net_inflow": -299377000.0,
+      "net_inflow_5d": -1634922500.0,
+      "amount": 1378371.0,
+      "leader": "粤宏远Ａ",
       "leader_chg": 9.98
+    },
+    {
+      "name": "机械设备",
+      "chg_pct": -1.48,
+      "chg_5d": 0.65,
+      "chg_20d": 12.54,
+      "net_inflow": -3548965500.0,
+      "net_inflow_5d": -1169459000.0,
+      "amount": 12471852.0,
+      "leader": "*ST宝馨",
+      "leader_chg": 10.24
+    },
+    {
+      "name": "汽车",
+      "chg_pct": -1.58,
+      "chg_5d": 2.09,
+      "chg_20d": 6.8,
+      "net_inflow": -3159418600.0,
+      "net_inflow_5d": 1179166900.0,
+      "amount": 6645116.0,
+      "leader": "海马汽车",
+      "leader_chg": 10.06
+    },
+    {
+      "name": "通信",
+      "chg_pct": -1.72,
+      "chg_5d": 3.81,
+      "chg_20d": 13.14,
+      "net_inflow": -6067409300.000001,
+      "net_inflow_5d": 6630162200.0,
+      "amount": 10500804.0,
+      "leader": "汇源通信",
+      "leader_chg": 10.04
     }
   ],
   "source": "腾讯财经行情接口（proxy.finance.qq.com）",
