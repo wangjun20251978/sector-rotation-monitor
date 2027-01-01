@@ -1,107 +1,93 @@
 {
   "trade_date": "2026-12-31",
-  "updated_at": "2026-12-31 23:46:39 (CST)",
-  "_trade_date_src": "datasource",
+  "updated_at": "2027-01-02 00:04:06 (CST)",
+  "_trade_date_src": "calendar",
   "indices": {
     "上证指数": {
       "price": 3610.97,
-      "chg": 27.4,
       "chg_pct": 0.76,
-      "_prev": 3583.57,
-      "_src": "tencent"
+      "chg": 27.4,
+      "_src": "eastmoney"
     },
     "深证成指": {
       "price": 10497.77,
-      "chg": 173.59,
       "chg_pct": 1.68,
-      "_prev": 10324.18,
-      "_src": "tencent"
+      "chg": 173.59,
+      "_src": "eastmoney"
     },
     "创业板指": {
       "price": 2227.2,
-      "chg": 31.86,
       "chg_pct": 1.45,
-      "_prev": 2195.34,
-      "_src": "tencent"
+      "chg": 31.86,
+      "_src": "eastmoney"
     },
     "科创50": {
       "price": 1238.45,
-      "chg": 20.54,
       "chg_pct": 1.69,
-      "_prev": 1217.91,
-      "_src": "tencent"
+      "chg": 20.54,
+      "_src": "eastmoney"
     },
     "沪深300": {
       "price": 3985.8,
-      "chg": 35.28,
       "chg_pct": 0.89,
-      "_prev": 3950.52,
-      "_src": "tencent"
+      "chg": 35.28,
+      "_src": "eastmoney"
     },
     "北证50": {
       "price": 777.25,
-      "chg": 18.43,
       "chg_pct": 2.43,
-      "_prev": 758.82,
-      "_src": "tencent"
+      "chg": 18.43,
+      "_src": "eastmoney"
     }
   },
   "style": {
     "大盘价值": {
       "price": 8714.84,
-      "chg": -51.93,
       "chg_pct": -0.59,
-      "_prev": 8766.77,
-      "_src": "tencent"
+      "chg": -51.93,
+      "_src": "eastmoney"
     },
     "小盘成长": {
       "price": 5616.44,
-      "chg": 115.28,
       "chg_pct": 2.1,
-      "_prev": 5501.16,
-      "_src": "tencent"
+      "chg": 115.28,
+      "_src": "eastmoney"
     },
     "国证成长": {
       "price": 4069.69,
-      "chg": 66.0,
       "chg_pct": 1.65,
-      "_prev": 4003.69,
-      "_src": "tencent"
+      "chg": 66.0,
+      "_src": "eastmoney"
     },
     "中证红利": {
       "price": 5639.17,
-      "chg": -27.89,
       "chg_pct": -0.49,
-      "_prev": 5667.06,
-      "_src": "tencent"
+      "chg": -27.89,
+      "_src": "eastmoney"
     },
     "中证1000": {
       "price": 6007.67,
-      "chg": 128.28,
       "chg_pct": 2.18,
-      "_prev": 5879.39,
-      "_src": "tencent"
+      "chg": 128.28,
+      "_src": "eastmoney"
     },
     "国证2000": {
       "price": 7956.91,
-      "chg": 181.64,
       "chg_pct": 2.34,
-      "_prev": 7775.27,
-      "_src": "tencent"
+      "chg": 181.64,
+      "_src": "eastmoney"
     },
     "科创50": {
       "price": 1238.45,
-      "chg": 20.54,
       "chg_pct": 1.69,
-      "_prev": 1217.91,
-      "_src": "tencent"
+      "chg": 20.54,
+      "_src": "eastmoney"
     },
     "沪深300": {
       "price": 3985.8,
-      "chg": 35.28,
       "chg_pct": 0.89,
-      "_prev": 3950.52,
-      "_src": "tencent"
+      "chg": 35.28,
+      "_src": "eastmoney"
     }
   },
   "sectors": [
